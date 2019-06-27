@@ -5,10 +5,10 @@ Soil Moisture Sensor
 Chloie Parsons, Ed Dearment, Matt Wilkin, Michael Chapman
 
 ## Links and Resources
-* [Github-TCP] (https://github.com/horticus-prime/TCP-server)
-* [Github-API] (https://github.com/horticus-prime/API-server)
-* [Github-Logger] (https://github.com/horticus-prime/Logger)
-* [Github-Python] (https://github.com/horticus-prime/Soil-sensor)
+* [Github-TCP](https://github.com/horticus-prime/TCP-server)
+* [Github-API](https://github.com/horticus-prime/API-server)
+* [Github-Logger](https://github.com/horticus-prime/Logger)
+* [Github-Python](https://github.com/horticus-prime/Soil-sensor)
 * [Travis-TCP] ()
 * [Travis-Logger] ()
 * [Travis-API] ()
