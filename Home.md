@@ -9,17 +9,14 @@ Chloie Parsons, Ed Dearment, Matt Wilkin, Michael Chapman
 * [Github-API](https://github.com/horticus-prime/API-server)
 * [Github-Logger](https://github.com/horticus-prime/Logger)
 * [Github-Python](https://github.com/horticus-prime/Soil-sensor)
-* [Travis-TCP] ()
-* [Travis-Logger] ()
-* [Travis-API] ()
-* [Heroku-TCP]()
-* [-API]()
-* [AWS_EB-Logger]()
+* [Travis-TCP](https://travis-ci.org/horticus-prime/TCP-server/builds/551561804?utm_source=github_status&utm_medium=notification)
+* [Travis-Logger](https://travis-ci.org/horticus-prime/Logger/builds/551563100?utm_source=github_status&utm_medium=notification)
+* [Travis-API](https://travis-ci.org/horticus-prime/API-server/builds/551562008?utm_source=github_status&utm_medium=notification)
+* [Heroku-TCP](https://calm-river-80577.herokuapp.com/)
+* [Heroku-API](https://polar-springs-72876.herokuapp.com/)
+* [AWS_EB-Logger](Logger.us-west-2.elasticbeanstalk.com)
 
 ## Documentation
-* [JSDOC-API]()
-* [JSDOC-Logger]()
-* [Swagger]()
 * [Group Agreement](https://docs.google.com/document/d/1brTOTgdmep_GdTFHebYKxx8pS-5edyxvIcfAM_1sXp4/edit?usp=sharing)
 
 ## Diagrams
